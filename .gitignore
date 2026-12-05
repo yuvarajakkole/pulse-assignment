@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+pulse.db
+node_modules/
+dist/
+.expo/
+.env
