@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Button, StyleSheet, Text, TextInput, View } from "react-native";
 
 // Set this to the machine running the backend, e.g. http://192.168.1.5:8000
-const API_URL = "http://192.168.1.5:8000";
+const API_URL = "http://192.168.1.100:8000";
 const SEEDED_CALLER = "+910000000001";
 const ASHA_LISTENER_ID = 1;
 
